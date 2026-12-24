@@ -1,0 +1,69 @@
+{
+  "name": "Soraya Osmund",
+  "description": "Soraya Osmund, Lunar Assassin of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #499.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/499.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Lunar Assassin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1217,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 638,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 101,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 93,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 87,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 105,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 68,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 119,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 76,
+      "display_type": "number"
+    }
+  ]
+}

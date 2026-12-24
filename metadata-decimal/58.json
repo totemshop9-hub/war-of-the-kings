@@ -1,0 +1,69 @@
+{
+  "name": "Seraphina Quayle",
+  "description": "Seraphina Quayle, Gilded Spellblade of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #58.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/58.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Gilded Spellblade"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 2380,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 954,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 112,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 117,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 130,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 97,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 125,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 150,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 137,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 155,
+      "display_type": "number"
+    }
+  ]
+}

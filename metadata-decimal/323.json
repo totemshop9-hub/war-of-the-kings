@@ -1,0 +1,69 @@
+{
+  "name": "Tobin Sablewood",
+  "description": "Tobin Sablewood, Phoenix Dawnbringer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #323.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/323.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Phoenix Dawnbringer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 486,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 117,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 48,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 17,
+      "display_type": "number"
+    }
+  ]
+}

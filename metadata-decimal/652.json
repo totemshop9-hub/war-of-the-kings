@@ -1,0 +1,69 @@
+{
+  "name": "Celeste Quillan",
+  "description": "Celeste Quillan, Griffon Beastlord of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #652.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/652.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Griffon Beastlord"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 639,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 127,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 30,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 26,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 25,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 43,
+      "display_type": "number"
+    }
+  ]
+}

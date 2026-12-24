@@ -1,0 +1,69 @@
+{
+  "name": "Odette Nocturne",
+  "description": "Odette Nocturne, Winter Beastlord of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #342.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/342.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Winter Beastlord"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1229,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 566,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 89,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 92,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 84,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 88,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 106,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Evangeline Saltmarsh",
+  "description": "Evangeline Saltmarsh, Owl Shadowdancer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #947.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/947.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Owl Shadowdancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 583,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 216,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 35,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 18,
+      "display_type": "number"
+    }
+  ]
+}

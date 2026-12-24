@@ -1,0 +1,69 @@
+{
+  "name": "Katya Windermere",
+  "description": "Katya Windermere, Wyvern Sovereign of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #464.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/464.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Wyvern Sovereign"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 746,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 159,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 25,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 21,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 48,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 47,
+      "display_type": "number"
+    }
+  ]
+}

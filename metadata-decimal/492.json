@@ -1,0 +1,69 @@
+{
+  "name": "Romy Quillan",
+  "description": "Romy Quillan, Hydra Archer of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #492.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/492.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Hydra Archer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1153,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 624,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 88,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 86,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 73,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 89,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 86,
+      "display_type": "number"
+    }
+  ]
+}

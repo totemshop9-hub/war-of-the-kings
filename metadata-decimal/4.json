@@ -1,0 +1,69 @@
+{
+  "name": "Melusine Carrow",
+  "description": "Melusine Carrow, Umbral Oracle of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #4.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/4.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Umbral Oracle"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 643,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 139,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 41,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Seraphina Lovelace",
+  "description": "Seraphina Lovelace, Owl Lancer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #544.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/544.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Owl Lancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 439,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 131,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 26,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 54,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 21,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 31,
+      "display_type": "number"
+    }
+  ]
+}

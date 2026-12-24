@@ -1,0 +1,69 @@
+{
+  "name": "Beatriz Ostrander",
+  "description": "Beatriz Ostrander, Wolf Pyromancer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #89.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/89.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Wolf Pyromancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 646,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 130,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 30,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 45,
+      "display_type": "number"
+    }
+  ]
+}

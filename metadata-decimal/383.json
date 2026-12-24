@@ -1,0 +1,69 @@
+{
+  "name": "Tamsin Grimsbane",
+  "description": "Tamsin Grimsbane, Sphinx Prophet of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #383.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/383.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Sphinx Prophet"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 437,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 142,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 25,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 28,
+      "display_type": "number"
+    }
+  ]
+}

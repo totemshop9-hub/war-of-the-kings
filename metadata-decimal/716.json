@@ -1,0 +1,69 @@
+{
+  "name": "Juno Yonge",
+  "description": "Juno Yonge, Astral Duelist of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #716.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/716.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Astral Duelist"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 793,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 323,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 69,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 84,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 69,
+      "display_type": "number"
+    }
+  ]
+}

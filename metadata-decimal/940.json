@@ -1,0 +1,69 @@
+{
+  "name": "Zora Aldenmere",
+  "description": "Zora Aldenmere, Radiant Spellblade of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #940.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/940.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Radiant Spellblade"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 457,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 87,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 47,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Vespera Lofthouse",
+  "description": "Vespera Lofthouse, Sphinx Paladin of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #246.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/246.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Sphinx Paladin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 964,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 250,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 57,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 48,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 65,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 58,
+      "display_type": "number"
+    }
+  ]
+}

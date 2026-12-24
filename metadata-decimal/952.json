@@ -1,0 +1,69 @@
+{
+  "name": "Honoria Ostrander",
+  "description": "Honoria Ostrander, Raven Vanguard of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #952.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/952.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Raven Vanguard"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1290,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 340,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 104,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 90,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 92,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 89,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 103,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 98,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 71,
+      "display_type": "number"
+    }
+  ]
+}

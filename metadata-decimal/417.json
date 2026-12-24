@@ -1,0 +1,69 @@
+{
+  "name": "Renata Zennor",
+  "description": "Renata Zennor, Winter Necromancer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #417.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/417.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Winter Necromancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 708,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 92,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 20,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 46,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 16,
+      "display_type": "number"
+    }
+  ]
+}

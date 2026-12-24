@@ -1,0 +1,69 @@
+{
+  "name": "Mira Quartermain",
+  "description": "Mira Quartermain, Celestial Oathkeeper of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #651.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/651.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Celestial Oathkeeper"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 847,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 362,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 55,
+      "display_type": "number"
+    }
+  ]
+}

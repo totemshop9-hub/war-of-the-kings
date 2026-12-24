@@ -1,0 +1,69 @@
+{
+  "name": "Amara Emberfall",
+  "description": "Amara Emberfall, Ironbound Templar of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #470.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/470.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Ironbound Templar"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1641,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 564,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 92,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 72,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 73,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 88,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 104,
+      "display_type": "number"
+    }
+  ]
+}

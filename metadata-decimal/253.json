@@ -1,0 +1,69 @@
+{
+  "name": "Leda Merrivale",
+  "description": "Leda Merrivale, Griffon Beastmaster of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #253.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/253.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Griffon Beastmaster"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1305,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 557,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 87,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 95,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 99,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 83,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 83,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 120,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 84,
+      "display_type": "number"
+    }
+  ]
+}

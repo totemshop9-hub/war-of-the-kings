@@ -1,0 +1,69 @@
+{
+  "name": "Soraya Umfraville",
+  "description": "Soraya Umfraville, Astral Earthshaker of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #196.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/196.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Astral Earthshaker"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1734,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 995,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 111,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 131,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 117,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 140,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 119,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 110,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 138,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 98,
+      "display_type": "number"
+    }
+  ]
+}

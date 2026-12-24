@@ -1,0 +1,69 @@
+{
+  "name": "Vespera Yarmouth",
+  "description": "Vespera Yarmouth, Storm Sentinel of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #305.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/305.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Storm Sentinel"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 732,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 342,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 56,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 56,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 61,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 68,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 57,
+      "display_type": "number"
+    }
+  ]
+}

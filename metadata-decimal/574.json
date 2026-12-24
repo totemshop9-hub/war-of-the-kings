@@ -1,0 +1,69 @@
+{
+  "name": "Mira Zephyr",
+  "description": "Mira Zephyr, Jade Oathkeeper of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #574.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/574.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Jade Oathkeeper"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 431,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 151,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 30,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 54,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 29,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 26,
+      "display_type": "number"
+    }
+  ]
+}

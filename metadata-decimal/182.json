@@ -1,0 +1,69 @@
+{
+  "name": "Gideon Juniper",
+  "description": "Gideon Juniper, Falcon Monarch of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #182.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/182.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Falcon Monarch"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 568,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 85,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 18,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 19,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 37,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 31,
+      "display_type": "number"
+    }
+  ]
+}

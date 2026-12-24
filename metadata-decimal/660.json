@@ -1,0 +1,69 @@
+{
+  "name": "Demetria Thistledown",
+  "description": "Demetria Thistledown, Obsidian Sovereign of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #660.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/660.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Obsidian Sovereign"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 511,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 162,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 29,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 18,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 28,
+      "display_type": "number"
+    }
+  ]
+}

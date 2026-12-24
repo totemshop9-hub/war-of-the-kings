@@ -1,0 +1,69 @@
+{
+  "name": "Vespera Oakenshield",
+  "description": "Vespera Oakenshield, Hydra Inquisitor of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #99.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/99.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Hydra Inquisitor"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1345,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 593,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 86,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 105,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 101,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 85,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 91,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 68,
+      "display_type": "number"
+    }
+  ]
+}

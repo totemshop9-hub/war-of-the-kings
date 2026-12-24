@@ -1,0 +1,69 @@
+{
+  "name": "Rowan Ravensworth",
+  "description": "Rowan Ravensworth, Silent Nightblade of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #680.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/680.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Silent Nightblade"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 568,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 135,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 26,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 41,
+      "display_type": "number"
+    }
+  ]
+}

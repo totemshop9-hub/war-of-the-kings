@@ -1,0 +1,69 @@
+{
+  "name": "Marcella Hartshorn",
+  "description": "Marcella Hartshorn, Ashen Assassin of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #811.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/811.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Ashen Assassin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1142,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 497,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 86,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 94,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 93,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 89,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 91,
+      "display_type": "number"
+    }
+  ]
+}

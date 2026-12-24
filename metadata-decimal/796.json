@@ -1,0 +1,69 @@
+{
+  "name": "Yannick Ashford",
+  "description": "Yannick Ashford, Infernal Warlord of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #796.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/796.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Infernal Warlord"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 967,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 275,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 58,
+      "display_type": "number"
+    }
+  ]
+}

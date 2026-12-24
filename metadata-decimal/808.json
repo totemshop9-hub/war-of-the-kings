@@ -1,0 +1,69 @@
+{
+  "name": "Quinlan Merrivale",
+  "description": "Quinlan Merrivale, Viper Gladiator of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #808.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/808.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Viper Gladiator"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 745,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 206,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 35,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 54,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 28,
+      "display_type": "number"
+    }
+  ]
+}

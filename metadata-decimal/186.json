@@ -1,0 +1,69 @@
+{
+  "name": "Tatiana Dunmore",
+  "description": "Tatiana Dunmore, Phoenix Duelist of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #186.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/186.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Phoenix Duelist"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 520,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 20,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 29,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 15,
+      "display_type": "number"
+    }
+  ]
+}
