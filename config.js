@@ -9,9 +9,9 @@
 //   node -e "const {ethers}=require('ethers');console.log(ethers.id('mintFree()').slice(0,10))"
 window.WOTK_CONFIG = {
   // TODO(parent): deployed WAR OF THE KINGS contract on Robinhood Chain.
-  contractAddress: "",
+  contractAddress: "0xefc119aa041aD04b7E050Ccc14bA1644693f8230",
   // TODO(parent): e.g. "https://opensea.io/collection/war-of-the-kings"
-  openSeaUrl: "https://opensea.io/War-Of-The-King",
+  openSeaUrl: "https://opensea.io/collection/war-of-the-kings",
   // TODO(parent): block explorer base, e.g. "https://explorer.example" (no trailing slash).
   // Tx links are built as explorerBaseUrl + "/tx/" + hash. Empty = hash shown as text.
   explorerBaseUrl: "",
