@@ -1,0 +1,69 @@
+{
+  "name": "Ansel Zealander",
+  "description": "Ansel Zealander, Silent Sentinel of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #659.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/659.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Silent Sentinel"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 903,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 206,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 63,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 73,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 57,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 56,
+      "display_type": "number"
+    }
+  ]
+}

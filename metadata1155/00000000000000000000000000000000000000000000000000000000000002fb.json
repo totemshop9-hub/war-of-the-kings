@@ -1,0 +1,69 @@
+{
+  "name": "Nolwenn Elmsworth",
+  "description": "Nolwenn Elmsworth, Abyssal Assassin of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #763.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/763.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Abyssal Assassin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 599,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 104,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 46,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 39,
+      "display_type": "number"
+    }
+  ]
+}

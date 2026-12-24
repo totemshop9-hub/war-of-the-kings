@@ -1,0 +1,69 @@
+{
+  "name": "Morgana Lofthouse",
+  "description": "Morgana Lofthouse, Owl Gladiator of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #46.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/46.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Owl Gladiator"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 717,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 61,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 35,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 21,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 29,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 33,
+      "display_type": "number"
+    }
+  ]
+}

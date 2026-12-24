@@ -1,0 +1,69 @@
+{
+  "name": "Cassandra Inkerman",
+  "description": "Cassandra Inkerman, Lunar Warden of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #32.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/32.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Lunar Warden"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 629,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 201,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 21,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 23,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 54,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 58,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 36,
+      "display_type": "number"
+    }
+  ]
+}

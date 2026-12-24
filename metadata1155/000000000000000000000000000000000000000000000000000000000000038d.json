@@ -1,0 +1,69 @@
+{
+  "name": "Isolde Jorund",
+  "description": "Isolde Jorund, Abyssal Voidwalker of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #909.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/909.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Abyssal Voidwalker"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 958,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 276,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 59,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 79,
+      "display_type": "number"
+    }
+  ]
+}

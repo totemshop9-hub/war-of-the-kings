@@ -1,0 +1,69 @@
+{
+  "name": "Tamsin Obsidian",
+  "description": "Tamsin Obsidian, Manticore Oathkeeper of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #453.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/453.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Manticore Oathkeeper"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 2274,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 934,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 145,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 118,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 149,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 127,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 135,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 140,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 136,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 139,
+      "display_type": "number"
+    }
+  ]
+}

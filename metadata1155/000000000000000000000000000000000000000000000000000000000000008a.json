@@ -1,0 +1,69 @@
+{
+  "name": "Lorelei Rookwood",
+  "description": "Lorelei Rookwood, Thorn Champion of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #138.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/138.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Thorn Champion"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 2104,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 638,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 136,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 149,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 129,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 114,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 145,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 109,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 169,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 135,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Rosalina Jewelridge",
+  "description": "Rosalina Jewelridge, Serpent Beastmaster of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #210.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/210.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Serpent Beastmaster"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 665,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 91,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 20,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 21,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 36,
+      "display_type": "number"
+    }
+  ]
+}

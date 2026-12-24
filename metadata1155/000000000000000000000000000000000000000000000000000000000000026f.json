@@ -1,0 +1,69 @@
+{
+  "name": "Jonas Calderon",
+  "description": "Jonas Calderon, Astral Warlock of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #623.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/623.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Astral Warlock"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1089,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 337,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 46,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 61,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 53,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 79,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 67,
+      "display_type": "number"
+    }
+  ]
+}

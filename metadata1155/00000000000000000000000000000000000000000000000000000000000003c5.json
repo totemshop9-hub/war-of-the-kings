@@ -1,0 +1,69 @@
+{
+  "name": "Leda Stonebridge",
+  "description": "Leda Stonebridge, Crimson Cryomancer of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #965.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/965.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Crimson Cryomancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 744,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 237,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 59,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 69,
+      "display_type": "number"
+    }
+  ]
+}

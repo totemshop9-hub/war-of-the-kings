@@ -1,0 +1,69 @@
+{
+  "name": "Petra Winterbourne",
+  "description": "Petra Winterbourne, Iron Prophet of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #662.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/662.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Iron Prophet"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1630,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 530,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 75,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 96,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 98,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 72,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 93,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 68,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Mireille Quartermain",
+  "description": "Mireille Quartermain, Dragon Champion of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #380.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/380.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Dragon Champion"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 939,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 317,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 72,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 68,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 84,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 64,
+      "display_type": "number"
+    }
+  ]
+}

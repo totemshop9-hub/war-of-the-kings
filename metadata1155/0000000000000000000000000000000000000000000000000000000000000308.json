@@ -1,0 +1,69 @@
+{
+  "name": "Seraphina Ulverston",
+  "description": "Seraphina Ulverston, Dire Hierophant of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #776.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/776.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Dire Hierophant"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1101,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 301,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 47,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Vera Everhart",
+  "description": "Vera Everhart, Stag Swordsman of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #540.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/540.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Stag Swordsman"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 759,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 118,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 15,
+      "display_type": "number"
+    }
+  ]
+}

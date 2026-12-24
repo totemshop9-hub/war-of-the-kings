@@ -1,0 +1,69 @@
+{
+  "name": "Aureline Karsten",
+  "description": "Aureline Karsten, Ember Warlock of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #369.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/369.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Ember Warlock"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 749,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 145,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 18,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 29,
+      "display_type": "number"
+    }
+  ]
+}

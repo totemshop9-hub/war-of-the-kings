@@ -1,0 +1,69 @@
+{
+  "name": "Halina Nighthawk",
+  "description": "Halina Nighthawk, Bear Voidwalker of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #468.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/468.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Bear Voidwalker"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 592,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 114,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 20,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 40,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 37,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 46,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 58,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 37,
+      "display_type": "number"
+    }
+  ]
+}

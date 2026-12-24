@@ -1,0 +1,69 @@
+{
+  "name": "Verena Ashford",
+  "description": "Verena Ashford, Gilded Warden of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #957.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/957.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Gilded Warden"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1038,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 240,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 69,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 67,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 44,
+      "display_type": "number"
+    }
+  ]
+}

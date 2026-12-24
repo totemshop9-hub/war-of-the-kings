@@ -1,0 +1,69 @@
+{
+  "name": "Opal Pendragon",
+  "description": "Opal Pendragon, Crimson Templar of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #848.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/848.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Crimson Templar"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1108,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 228,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 58,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 52,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 47,
+      "display_type": "number"
+    }
+  ]
+}

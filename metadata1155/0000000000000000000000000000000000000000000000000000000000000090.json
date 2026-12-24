@@ -1,0 +1,69 @@
+{
+  "name": "Wendell Redmayne",
+  "description": "Wendell Redmayne, Lion Sentinel of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #144.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/144.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Lion Sentinel"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1407,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 635,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 101,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 103,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 80,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 97,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 91,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 89,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 111,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 70,
+      "display_type": "number"
+    }
+  ]
+}

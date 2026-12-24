@@ -1,0 +1,69 @@
+{
+  "name": "Marisol Fairwind",
+  "description": "Marisol Fairwind, Hydra Cryomancer of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #288.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/288.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Hydra Cryomancer"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 510,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 166,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 48,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 36,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 39,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 18,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 29,
+      "display_type": "number"
+    }
+  ]
+}

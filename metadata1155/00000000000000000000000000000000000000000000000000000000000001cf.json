@@ -1,0 +1,69 @@
+{
+  "name": "Seraphine Redmayne",
+  "description": "Seraphine Redmayne, Radiant Vanguard of the King tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crown. Token #463.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/463.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "King"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Radiant Vanguard"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crown"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1477,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 513,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 72,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 103,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 97,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 92,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 104,
+      "display_type": "number"
+    }
+  ]
+}

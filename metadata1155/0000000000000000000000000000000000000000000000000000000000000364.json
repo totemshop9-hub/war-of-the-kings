@@ -1,0 +1,69 @@
+{
+  "name": "Rowan Umfraville",
+  "description": "Rowan Umfraville, Abyssal Tidecaller of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #868.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/868.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Abyssal Tidecaller"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 477,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 67,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 37,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 30,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 19,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 25,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 44,
+      "display_type": "number"
+    }
+  ]
+}

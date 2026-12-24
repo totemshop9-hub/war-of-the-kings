@@ -1,0 +1,69 @@
+{
+  "name": "Astrid Harrowgate",
+  "description": "Astrid Harrowgate, Abyssal Nightblade of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #489.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/489.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Abyssal Nightblade"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1625,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 622,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 103,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 110,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 143,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 117,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 150,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 106,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 138,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 120,
+      "display_type": "number"
+    }
+  ]
+}

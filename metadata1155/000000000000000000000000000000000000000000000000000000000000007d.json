@@ -1,0 +1,69 @@
+{
+  "name": "Tamsin Mistral",
+  "description": "Tamsin Mistral, Verdant Nightblade of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #125.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/125.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Verdant Nightblade"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 936,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 147,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 56,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 78,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 59,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 52,
+      "display_type": "number"
+    }
+  ]
+}

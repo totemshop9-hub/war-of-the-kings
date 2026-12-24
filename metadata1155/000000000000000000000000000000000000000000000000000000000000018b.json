@@ -1,0 +1,69 @@
+{
+  "name": "Maelis Lofthouse",
+  "description": "Maelis Lofthouse, Velvet Warden of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #395.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/395.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Velvet Warden"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 590,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 104,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 26,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 30,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 48,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 37,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 46,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 29,
+      "display_type": "number"
+    }
+  ]
+}

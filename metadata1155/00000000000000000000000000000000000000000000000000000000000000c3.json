@@ -1,0 +1,69 @@
+{
+  "name": "Ophelia Yewtree",
+  "description": "Ophelia Yewtree, Dragon Assassin of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #195.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/195.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Dragon Assassin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 713,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 146,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 45,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 54,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 49,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 28,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 33,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 37,
+      "display_type": "number"
+    }
+  ]
+}

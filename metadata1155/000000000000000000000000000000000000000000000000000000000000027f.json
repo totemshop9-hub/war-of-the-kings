@@ -1,0 +1,69 @@
+{
+  "name": "Mireille Karsten",
+  "description": "Mireille Karsten, Gilded Runeknight of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #639.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/639.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Gilded Runeknight"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1115,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 190,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 59,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 76,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 56,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 41,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 70,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 62,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 56,
+      "display_type": "number"
+    }
+  ]
+}

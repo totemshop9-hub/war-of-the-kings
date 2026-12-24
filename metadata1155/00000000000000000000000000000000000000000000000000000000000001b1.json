@@ -1,0 +1,69 @@
+{
+  "name": "Fiorella Northgate",
+  "description": "Fiorella Northgate, Crimson Tidecaller of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #433.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/433.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Crimson Tidecaller"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 566,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 197,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 31,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 55,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 20,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 56,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 40,
+      "display_type": "number"
+    }
+  ]
+}

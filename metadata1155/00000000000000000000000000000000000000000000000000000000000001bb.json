@@ -1,0 +1,69 @@
+{
+  "name": "Calista Lockhart",
+  "description": "Calista Lockhart, Dire Paladin of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #443.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/443.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Dire Paladin"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 555,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 174,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 32,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 27,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 18,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 26,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 24,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 26,
+      "display_type": "number"
+    }
+  ]
+}

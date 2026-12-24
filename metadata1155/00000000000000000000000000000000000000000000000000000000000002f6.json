@@ -1,0 +1,69 @@
+{
+  "name": "Marcella Obsidian",
+  "description": "Marcella Obsidian, Griffon Sovereign of the God tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Sun Halo. Token #758.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/758.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "God"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Griffon Sovereign"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Sun Halo"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1635,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 949,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 145,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 114,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 121,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 95,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 118,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 137,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 133,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 150,
+      "display_type": "number"
+    }
+  ]
+}

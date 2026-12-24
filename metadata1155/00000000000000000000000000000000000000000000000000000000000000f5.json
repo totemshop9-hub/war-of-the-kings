@@ -1,0 +1,69 @@
+{
+  "name": "Sable Tallowmere",
+  "description": "Sable Tallowmere, Dire Warlock of the Mercenary tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Crossed Swords. Token #245.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/245.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Mercenary"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Dire Warlock"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Crossed Swords"
+    },
+    {
+      "trait_type": "HP",
+      "value": 538,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 154,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 47,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 34,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 44,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 43,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 22,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 39,
+      "display_type": "number"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "name": "Lyra Zabriskie",
+  "description": "Lyra Zabriskie, Spectral Voidwalker of the Knight tier, stands ready in the War of the Kings. One of 1,000 unique heroes forged for the battle for the throne. Emblem: Shield. Token #612.",
+  "image": "https://totemshop9-hub.github.io/war-of-the-kings/art/612.jpg",
+  "attributes": [
+    {
+      "trait_type": "Tier",
+      "value": "Knight"
+    },
+    {
+      "trait_type": "Class",
+      "value": "Spectral Voidwalker"
+    },
+    {
+      "trait_type": "Emblem",
+      "value": "Shield"
+    },
+    {
+      "trait_type": "HP",
+      "value": 1028,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "MP",
+      "value": 358,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "STR",
+      "value": 50,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEX",
+      "value": 66,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "INT",
+      "value": 71,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "VIT",
+      "value": 77,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "AGI",
+      "value": 64,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "LUK",
+      "value": 38,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "ATK",
+      "value": 74,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "DEF",
+      "value": 42,
+      "display_type": "number"
+    }
+  ]
+}
