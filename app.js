@@ -266,7 +266,7 @@
       els.mintPaid.textContent = "Mint Paid · $0.50";
       els.mintPaid.disabled = true;
     } else {
-      els.mintFree.textContent = "Mint Free · 1 per wallet";
+      els.mintFree.textContent = "Mint Free on OpenSea · 2 per wallet";
       els.mintFree.disabled = !(ready && state.phase === phaseValues.free && poolRemaining("free") !== 0);
       var priceLabel = "$0.50";
       if (state.paidPriceWei !== null) {
@@ -385,7 +385,7 @@
     }).then(function () { state.busy = false; render(); });
   }
   els.mintFree.addEventListener("click", function () {
-    sendMint((cfg.selectors || {}).mintFree, 0n, "Free mint");
+    window.open(cfg.openSeaUrl, "_blank");
   });
   els.mintPaid.addEventListener("click", function () {
     if (state.paidPriceWei === null) {

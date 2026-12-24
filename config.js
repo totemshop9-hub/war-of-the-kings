@@ -9,9 +9,9 @@
 //   node -e "const {ethers}=require('ethers');console.log(ethers.id('mintFree()').slice(0,10))"
 window.WOTK_CONFIG = {
   // TODO(parent): deployed WAR OF THE KINGS contract on Robinhood Chain.
-  contractAddress: "0xefc119aa041aD04b7E050Ccc14bA1644693f8230",
-  // TODO(parent): e.g. "https://opensea.io/collection/war-of-the-kings"
-  openSeaUrl: "https://opensea.io/collection/war-of-the-kings",
+  contractAddress: "0x4f90cf1608c5f83119f468b50e7bc174830db1bc",
+  // TODO(parent): e.g. "https://opensea.io/collection/war-of-the-kings-196016985"
+  openSeaUrl: "https://opensea.io/collection/war-of-the-kings-196016985",
   // TODO(parent): block explorer base, e.g. "https://explorer.example" (no trailing slash).
   // Tx links are built as explorerBaseUrl + "/tx/" + hash. Empty = hash shown as text.
   explorerBaseUrl: "",
@@ -30,7 +30,7 @@ window.WOTK_CONFIG = {
   mintOpensAt: "2026-12-24T11:00:00Z",
   totalSupply: 1000,
   // 3 mint menus: FREE MINT 600 / WHITELIST RESERVE 200 / PAID MINT 200.
-  allocations: { free: 600, reserve: 200, paid: 200 },
+  allocations: { free: 750, reserve: 250, paid: 0 },
   paidPriceUsd: 0.50,
   maxPaidPerWallet: 5,
 
