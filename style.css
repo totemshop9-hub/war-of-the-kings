@@ -117,6 +117,20 @@ main{max-width:var(--max); margin:0 auto; padding:0 1rem 3rem}
 }
 .qty-btn:hover{background:var(--panel-2)}
 .qty-value{min-width:1.6rem; text-align:center; font-weight:700; font-variant-numeric:tabular-nums}
+/* ---------- 3 mint menu cards ---------- */
+.mint-cards{display:grid; gap:.8rem; margin-top:.4rem}
+.mint-card{background:var(--panel); border:1px solid var(--line-soft); border-radius:12px; padding:1rem}
+.mint-card-locked{opacity:.92; border-style:dashed}
+.mint-card-head{display:flex; align-items:center; justify-content:space-between; gap:.8rem; flex-wrap:wrap}
+.mint-card-head h3{margin:0; font-size:1.05rem; letter-spacing:.08em; color:var(--gold-2)}
+.mint-status{font-size:.75rem; font-weight:700; letter-spacing:.05em; text-transform:uppercase; padding:.25rem .6rem; border-radius:999px; border:1px solid var(--line); color:var(--muted); white-space:nowrap}
+.mint-status.active{color:var(--ok); border-color:rgba(127,214,164,.5)}
+.mint-status.locked{color:var(--warn); border-color:rgba(232,195,122,.45)}
+.mint-card-terms{color:var(--muted); font-size:.9rem; margin:.5rem 0 .2rem}
+.mint-remaining{color:var(--text); font-weight:700; font-variant-numeric:tabular-nums; margin:.2rem 0 .8rem}
+.mint-locked-note{color:var(--faint); font-size:.9rem; font-weight:600; margin:0; padding:.7rem .9rem; border:1px solid var(--line-soft); border-radius:999px; text-align:center}
+.mint-card .paid-row{margin-top:0}
+@media (max-width:420px){.mint-card-head h3{font-size:.95rem}.mint-status{white-space:normal}}
 .mint-note{color:var(--faint); font-size:.85rem; margin:.8rem 0 0}
 .tx-status{font-size:.9rem; margin:.6rem 0 0; min-height:1.2em; word-break:break-all}
 .tx-status.ok{color:var(--ok)} .tx-status.err{color:var(--err)} .tx-status.warn{color:var(--warn)}

@@ -13,6 +13,9 @@
     phaseBadge: $("phase-badge"), supplyText: $("supply-text"), supplyFill: $("supply-fill"),
     contractLine: $("contract-line"), walletLine: $("wallet-line"),
     mintFree: $("mint-free-btn"), mintPaid: $("mint-paid-btn"),
+    freeStatus: $("free-status"), freeRemaining: $("free-remaining"),
+    reserveStatus: $("reserve-status"), reserveRemaining: $("reserve-remaining"),
+    paidStatus: $("paid-status"), paidRemaining: $("paid-remaining"),
     qtyMinus: $("qty-minus"), qtyPlus: $("qty-plus"), qtyValue: $("qty-value"),
     txStatus: $("tx-status"),
     preregCount: $("prereg-count"), preregForm: $("prereg-form"),
@@ -27,6 +30,14 @@
     minted: null,           // totalSupply from contract
     maxSupply: cfg.totalSupply || 1000,
     paidPriceWei: null,     // BigInt, from paidPrice()/mintPrice()
+    // Per-menu minted counts from reserveMinted()/freeMinted()/paidMinted();
+    // null = unknown (no contract yet) -> card shows the full allocation.
+    poolMinted: { free: null, reserve: null, paid: null },
+    poolCap: {
+      free: (cfg.allocations && cfg.allocations.free) || 600,
+      reserve: (cfg.allocations && cfg.allocations.reserve) || 200,
+      paid: (cfg.allocations && cfg.allocations.paid) || 200
+    },
     qty: 1, preregSig: null
   };
 
@@ -130,12 +141,24 @@
       readUint(sel.maxSupply),
       readUint(sel.paidPrice).then(function (v) {
         return v !== null && v > 0n ? v : readUint(sel.mintPrice);
-      })
+      }),
+      readUint(sel.freeMinted),
+      readUint(sel.reserveMinted),
+      readUint(sel.paidMinted),
+      readUint(sel.freeMax),
+      readUint(sel.reserveMax),
+      readUint(sel.paidMax)
     ]).then(function (vals) {
       if (vals[0] !== null) state.phase = Number(vals[0]);
       if (vals[1] !== null) state.minted = Number(vals[1]);
       if (vals[2] !== null && vals[2] > 0n) state.maxSupply = Number(vals[2]);
       if (vals[3] !== null && vals[3] > 0n) state.paidPriceWei = vals[3];
+      if (vals[4] !== null) state.poolMinted.free = Number(vals[4]);
+      if (vals[5] !== null) state.poolMinted.reserve = Number(vals[5]);
+      if (vals[6] !== null) state.poolMinted.paid = Number(vals[6]);
+      if (vals[7] !== null && vals[7] > 0n) state.poolCap.free = Number(vals[7]);
+      if (vals[8] !== null && vals[8] > 0n) state.poolCap.reserve = Number(vals[8]);
+      if (vals[9] !== null && vals[9] > 0n) state.poolCap.paid = Number(vals[9]);
       render();
     }).catch(function () { render(); });
   }
@@ -149,11 +172,56 @@
     if (state.phase === phaseValues.closed) return "Mint closed";
     return "Checking phase…";
   }
+  function poolRemaining(pool) {
+    var minted = state.poolMinted[pool];
+    if (minted === null) return null; // unknown -> show allocation
+    return Math.max(0, state.poolCap[pool] - minted);
+  }
+  function renderPool(el, pool) {
+    var cap = state.poolCap[pool], rem = poolRemaining(pool);
+    el.textContent = (rem === null ? cap : rem).toLocaleString("en-US") + " / " +
+      cap.toLocaleString("en-US") + " remaining" +
+      (rem === null ? "" : " · " + state.poolMinted[pool].toLocaleString("en-US") + " minted");
+  }
+  function setStatus(el, text, kind) {
+    el.textContent = text;
+    el.className = "mint-status" + (kind ? " " + kind : "");
+  }
+  function renderPools() {
+    renderPool(els.freeRemaining, "free");
+    renderPool(els.reserveRemaining, "reserve");
+    renderPool(els.paidRemaining, "paid");
+    var freeRem = poolRemaining("free"), paidRem = poolRemaining("paid");
+    // WHITELIST RESERVE is never public, in any phase.
+    setStatus(els.reserveStatus, "Locked for the public", "locked");
+    if (!hasContract) {
+      setStatus(els.freeStatus, "Locked — not live yet", "locked");
+      setStatus(els.paidStatus, "Locked — not live yet", "locked");
+    } else if (state.phase === phaseValues.free) {
+      if (freeRem === 0) setStatus(els.freeStatus, "Sold out", "locked");
+      else setStatus(els.freeStatus, "Active", "active");
+      setStatus(els.paidStatus, "Locked — opens after free sells out", "locked");
+    } else if (state.phase === phaseValues.paid) {
+      setStatus(els.freeStatus, freeRem === 0 ? "Sold out" : "Closed", "locked");
+      if (paidRem === 0) setStatus(els.paidStatus, "Sold out", "locked");
+      else setStatus(els.paidStatus, "Active", "active");
+    } else if (state.phase === phaseValues.ended) {
+      setStatus(els.freeStatus, freeRem === 0 ? "Sold out" : "Ended", "locked");
+      setStatus(els.paidStatus, paidRem === 0 ? "Sold out" : "Ended", "locked");
+    } else if (state.phase === phaseValues.closed) {
+      setStatus(els.freeStatus, "Locked — mint closed", "locked");
+      setStatus(els.paidStatus, "Locked — opens after free sells out", "locked");
+    } else {
+      setStatus(els.freeStatus, "Checking phase…", "");
+      setStatus(els.paidStatus, "Checking phase…", "");
+    }
+  }
   function render() {
     els.phaseBadge.textContent = phaseName();
     els.phaseBadge.className = "phase-badge" +
       (state.phase === phaseValues.free ? " live-free" :
        state.phase === phaseValues.paid ? " live-paid" : "");
+    renderPools();
 
     if (hasContract && state.minted !== null) {
       els.supplyText.textContent = state.minted.toLocaleString("en-US") + " / " +
@@ -199,13 +267,13 @@
       els.mintPaid.disabled = true;
     } else {
       els.mintFree.textContent = "Mint Free · 1 per wallet";
-      els.mintFree.disabled = !(ready && state.phase === phaseValues.free);
+      els.mintFree.disabled = !(ready && state.phase === phaseValues.free && poolRemaining("free") !== 0);
       var priceLabel = "$0.50";
       if (state.paidPriceWei !== null) {
         priceLabel = formatEth(state.paidPriceWei * BigInt(state.qty)) + " ETH";
       }
       els.mintPaid.textContent = "Mint Paid ×" + state.qty + " · " + priceLabel;
-      els.mintPaid.disabled = !(ready && state.phase === phaseValues.paid && state.paidPriceWei !== null);
+      els.mintPaid.disabled = !(ready && state.phase === phaseValues.paid && state.paidPriceWei !== null && poolRemaining("paid") !== 0);
     }
     els.qtyValue.textContent = String(state.qty);
   }

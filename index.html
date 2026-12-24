@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WAR OF THE KINGS — Mint</title>
-<meta name="description" content="WAR OF THE KINGS: 1,000 unique MMORPG heroes on Robinhood Chain. 600 free mint, 200 paid mint at $0.50, 200 team reserve. Free mint opens Dec 24, 2026, 18:00 WIB. Game release: December 31, 2026.">
+<meta name="description" content="WAR OF THE KINGS: 1,000 unique MMORPG heroes on Robinhood Chain. 600 FREE MINT, 200 WHITELIST RESERVE, 200 PAID MINT at $0.50. Free mint opens Dec 24, 2026, 18:00 WIB. Game release: December 31, 2026.">
 <meta property="og:title" content="WAR OF THE KINGS — Mint">
 <meta property="og:description" content="1,000 unique MMORPG heroes. Free mint opens Dec 24, 2026, 18:00 WIB. Game release: December 31, 2026.">
 <meta property="og:type" content="website">
@@ -77,17 +77,36 @@
         <p class="contract-line" id="contract-line" hidden></p>
         <p class="wallet-line" id="wallet-line">Wallet not connected</p>
 
-        <button id="mint-free-btn" class="btn btn-primary btn-block" type="button" disabled>Mint opens Dec 24, 18:00 WIB</button>
+        <div class="mint-cards">
+          <article class="mint-card" id="card-free">
+            <div class="mint-card-head"><h3>FREE MINT</h3><span class="mint-status" id="free-status">Locked — not live yet</span></div>
+            <p class="mint-card-terms">600 heroes · cap 1/wallet · opens 18:00 WIB, 24 Dec 2026</p>
+            <p class="mint-remaining" id="free-remaining">600 / 600 remaining</p>
+            <button id="mint-free-btn" class="btn btn-primary btn-block" type="button" disabled>Mint opens Dec 24, 18:00 WIB</button>
+          </article>
 
-        <div class="paid-row">
-          <div class="qty" aria-label="Paid mint quantity">
-            <button id="qty-minus" class="qty-btn" type="button" aria-label="Decrease quantity">−</button>
-            <span id="qty-value" class="qty-value">1</span>
-            <button id="qty-plus" class="qty-btn" type="button" aria-label="Increase quantity">+</button>
-          </div>
-          <button id="mint-paid-btn" class="btn btn-secondary" type="button" disabled>Mint Paid · $0.50</button>
+          <article class="mint-card mint-card-locked" id="card-whitelist">
+            <div class="mint-card-head"><h3>WHITELIST RESERVE</h3><span class="mint-status" id="reserve-status">Locked for the public</span></div>
+            <p class="mint-card-terms">200 heroes · Wallet 2 only · team reserve IDs 1–200 · reserved, not yet minted · locked for the public</p>
+            <p class="mint-remaining" id="reserve-remaining">200 / 200 remaining</p>
+            <p class="mint-locked-note">🔒 Reserved for Wallet 2 — no public mint</p>
+          </article>
+
+          <article class="mint-card" id="card-paid">
+            <div class="mint-card-head"><h3>PAID MINT</h3><span class="mint-status" id="paid-status">Locked — not live yet</span></div>
+            <p class="mint-card-terms">200 heroes · $0.50 · cap 5/wallet · opens after the free mint sells out</p>
+            <p class="mint-remaining" id="paid-remaining">200 / 200 remaining</p>
+            <div class="paid-row">
+              <div class="qty" aria-label="Paid mint quantity">
+                <button id="qty-minus" class="qty-btn" type="button" aria-label="Decrease quantity">−</button>
+                <span id="qty-value" class="qty-value">1</span>
+                <button id="qty-plus" class="qty-btn" type="button" aria-label="Increase quantity">+</button>
+              </div>
+              <button id="mint-paid-btn" class="btn btn-secondary" type="button" disabled>Mint Paid · $0.50</button>
+            </div>
+          </article>
         </div>
-        <p class="mint-note" id="mint-note">Free mint: 600 heroes, max 1 per wallet. Paid mint: 200 heroes at $0.50, max 5 per wallet. Gas is paid in ETH on Robinhood Chain.</p>
+        <p class="mint-note" id="mint-note">600 + 200 + 200 = 1,000 heroes. Gas is paid in ETH on Robinhood Chain.</p>
         <p class="tx-status" id="tx-status" role="status" aria-live="polite"></p>
       </div>
     </div>
@@ -206,13 +225,13 @@
         <span role="columnheader">Pool</span><span role="columnheader">Heroes</span><span role="columnheader">Terms</span>
       </div>
       <div class="alloc-row" role="row">
-        <span class="alloc-name">Free mint</span><span class="alloc-num">600</span><span>Free · max 1 per wallet · opens Dec 24, 2026, 18:00 WIB</span>
+        <span class="alloc-name">FREE MINT</span><span class="alloc-num">600</span><span>Free · cap 1/wallet · opens 18:00 WIB, 24 Dec 2026</span>
       </div>
       <div class="alloc-row" role="row">
-        <span class="alloc-name">Paid mint</span><span class="alloc-num">200</span><span>$0.50 per hero · max 5 per wallet</span>
+        <span class="alloc-name">WHITELIST RESERVE</span><span class="alloc-num">200</span><span>Wallet 2 only · team reserve IDs 1–200 · reserved, not yet minted · locked for the public</span>
       </div>
       <div class="alloc-row" role="row">
-        <span class="alloc-name">Team reserve</span><span class="alloc-num">200</span><span>Reserved, not yet minted — IDs 1–200 locked owner-only, minted later as needed</span>
+        <span class="alloc-name">PAID MINT</span><span class="alloc-num">200</span><span>$0.50 per hero · cap 5/wallet · opens after the free mint sells out</span>
       </div>
       <div class="alloc-row alloc-total" role="row">
         <span class="alloc-name">Total supply</span><span class="alloc-num">1,000</span><span>Creator royalty 10% on secondary sales</span>
