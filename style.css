@@ -299,3 +299,64 @@ main{max-width:var(--max); margin:0 auto; padding:0 1rem 3rem}
 }
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ===== WAR OF THE KINGS identity: sky-kingdom editorial, artwork-led ===== */
+:root{
+  --bg:#f6efdd; --bg-2:#efe3c8; --panel:#fffaf0; --panel-2:#fdf3dc;
+  --line:#cbb27a; --line-soft:#e2d2ab;
+  --text:#17233f; --muted:#4d5870; --faint:#7a7462;
+  --gold:#a87c1f; --gold-2:#8a6420; --gold-ink:#fff8e6;
+  --radius:4px;
+}
+body{background:
+  linear-gradient(180deg,#dceefb 0,#f6efdd 420px,#f6efdd 100%);
+  color:var(--text)}
+.topbar{background:rgba(255,250,240,.94);border-bottom:2px solid var(--gold);backdrop-filter:none}
+.brand{letter-spacing:.18em;text-transform:uppercase}
+.topnav a{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700}
+.btn{border-radius:2px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}
+.btn-primary{background:#17233f;color:#f3dfae;border:1px solid #17233f;box-shadow:0 3px 0 #a87c1f}
+.btn-primary:hover:not(:disabled){background:#22335c;filter:none}
+.btn-secondary,.btn-ghost{background:transparent;color:var(--text);border-color:var(--gold)}
+.section{padding:3.2rem 0 .6rem;border-top:1px solid var(--line-soft)}
+.section h2{font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;text-transform:uppercase}
+.eyebrow{color:var(--gold-2)}
+.banner-hero{border-bottom:3px solid var(--gold);background:#bfe0f5}
+.banner-img{will-change:transform;transform:scale(1.06)}
+.banner-sub{color:#17233f;font-family:"Cinzel",Georgia,serif;font-weight:800;letter-spacing:.28em;text-transform:uppercase;text-shadow:0 1px 0 #fff,0 2px 14px rgba(255,255,255,.95)}
+.banner-release{background:#17233f;color:#f3dfae;border-color:#17233f;border-radius:2px}
+.banner-ghost{background:rgba(255,250,240,.92);color:#17233f;border-color:#17233f}
+.hero-h2{text-transform:uppercase}
+.lede{font-family:"Playfair Display",Georgia,serif;font-size:1.18rem;color:#33415e}
+.game-release{border-radius:2px;background:#fffaf0;color:var(--gold-2)}
+.cd-cell{background:#17233f;border:1px solid #17233f;border-radius:2px;color:#f6efdd;box-shadow:0 3px 0 #a87c1f}
+.cd-num{font-family:"Cinzel",Georgia,serif;color:#f3dfae}
+.cd-unit{color:#cbb27a}
+.cd-cell.tick{animation:cdTick .45s ease}
+@keyframes cdTick{0%{transform:translateY(0)}40%{transform:translateY(-3px)}100%{transform:translateY(0)}}
+.mint-panel{background:#fffaf0;border:2px solid #17233f;border-radius:2px;box-shadow:8px 8px 0 rgba(168,124,31,.35)}
+.phase-badge{border-radius:2px;border-color:var(--gold);color:var(--gold-2)}
+.supply-bar{background:#e9dcbc;border-color:var(--line-soft);border-radius:2px}
+.supply-fill{background:#a87c1f;border-radius:0}
+.mint-cards{grid-template-columns:1fr}
+@media(min-width:720px){.mint-cards{grid-template-columns:1.35fr 1fr}}
+.mint-card{background:#fff;border:1px solid var(--line);border-top:5px solid #a87c1f;border-radius:2px;transition:transform .25s ease,box-shadow .25s ease}
+.mint-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(23,35,63,.16)}
+#card-team-keep{border-top-color:#17233f;background:#f1e8d2}
+.mint-status{border-radius:2px}
+.mint-locked-note{border-radius:2px;background:#17233f;color:#f3dfae;border-color:#17233f}
+.hero-art img{border:2px solid #17233f;border-radius:2px;box-shadow:10px 10px 0 rgba(168,124,31,.4);animation:heroFloat 7s ease-in-out infinite;will-change:transform}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-10px) rotate(.4deg)}}
+.pillar,.tier-card,.alloc-table,.prereg-panel,.faq details{background:#fffaf0;border:1px solid var(--line-soft);border-radius:2px}
+.pillar{border-top:4px solid var(--gold)}
+.alloc-head{background:#17233f;color:#f3dfae}
+input,textarea{background:#fff;color:var(--text);border:1px solid var(--line);border-radius:2px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+#petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.banner-overlay{z-index:3}
+@media (prefers-reduced-motion:reduce){
+  .hero-art img,.cd-cell.tick{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}

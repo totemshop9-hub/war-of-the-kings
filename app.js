@@ -293,3 +293,91 @@
   setInterval(refreshSupply, 15000);
   setInterval(render, 30000);
 })();
+
+/* Dynamic layer: petals, parallax, scroll reveal, countdown tick.
+   Lightweight, pointer-events none, respects reduced motion. */
+(function () {
+  "use strict";
+  var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // scroll reveal
+  var targets = document.querySelectorAll(".section, .mint-card, .pillar, .tier-card, .hero-art, .alloc-table, .prereg-panel");
+  if ("IntersectionObserver" in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach(function (el) { el.classList.add("reveal"); io.observe(el); });
+  }
+  // countdown second tick
+  var secs = document.getElementById("cd-secs");
+  if (secs && !reduced) {
+    var last = secs.textContent;
+    setInterval(function () {
+      if (secs.textContent !== last) {
+        last = secs.textContent;
+        var cell = secs.closest(".cd-cell");
+        if (cell) { cell.classList.remove("tick"); void cell.offsetWidth; cell.classList.add("tick"); }
+      }
+    }, 250);
+  }
+  if (reduced) return;
+  // hero parallax (scroll, rAF-throttled)
+  var img = document.querySelector(".banner-img");
+  var ticking = false;
+  function parallax() {
+    ticking = false;
+    if (!img) return;
+    var y = window.scrollY || 0;
+    if (y < 900) img.style.transform = "scale(1.06) translateY(" + (y * 0.14) + "px)";
+  }
+  window.addEventListener("scroll", function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(parallax); }
+  }, { passive: true });
+  parallax();
+  // falling petals over the banner (canvas, ~26 particles)
+  var hero = document.querySelector(".banner-hero");
+  if (!hero || !window.CanvasRenderingContext2D) return;
+  var canvas = document.createElement("canvas");
+  canvas.id = "petals"; canvas.setAttribute("aria-hidden", "true");
+  hero.appendChild(canvas);
+  var ctx = canvas.getContext("2d");
+  var W = 0, H = 0, petals = [], running = true;
+  function resize() {
+    W = canvas.width = hero.clientWidth;
+    H = canvas.height = hero.clientHeight;
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  for (var i = 0; i < 26; i++) {
+    petals.push({
+      x: Math.random(), y: Math.random(), r: 2 + Math.random() * 4,
+      vy: 0.25 + Math.random() * 0.55, sway: Math.random() * Math.PI * 2,
+      rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.02,
+      gold: Math.random() < 0.35
+    });
+  }
+  function frame(t) {
+    if (!running) return;
+    ctx.clearRect(0, 0, W, H);
+    petals.forEach(function (p) {
+      p.y += p.vy / Math.max(H, 1) * 2.2;
+      p.sway += 0.008; p.rot += p.vr;
+      if (p.y > 1.05) { p.y = -0.05; p.x = Math.random(); }
+      var x = p.x * W + Math.sin(p.sway) * 18, y = p.y * H;
+      ctx.save(); ctx.translate(x, y); ctx.rotate(p.rot);
+      ctx.fillStyle = p.gold ? "rgba(232,195,122,.85)" : "rgba(255,205,220,.8)";
+      ctx.beginPath(); ctx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      var vis = entries[0].isIntersecting;
+      if (vis && !running) { running = true; requestAnimationFrame(frame); }
+      if (!vis) running = false;
+    }).observe(hero);
+  }
+})();
