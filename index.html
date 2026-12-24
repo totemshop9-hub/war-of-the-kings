@@ -69,7 +69,7 @@
 
       <div class="mint-panel" id="mint">
         <div class="mint-head">
-          <span class="phase-badge" id="phase-badge">Not live yet</span>
+          <span class="phase-badge" id="phase-badge">Free mint opens Dec 24, 18:00 WIB</span>
           <span class="supply-text" id="supply-text">Supply 1,000</span>
         </div>
         <div class="supply-bar" aria-hidden="true"><div class="supply-fill" id="supply-fill"></div></div>
@@ -84,28 +84,14 @@
             <button id="mint-free-btn" class="btn btn-primary btn-block" type="button" disabled>Mint opens Dec 24, 18:00 WIB</button>
           </article>
 
-          <article class="mint-card mint-card-locked" id="card-whitelist">
-            <div class="mint-card-head"><h3>WHITELIST RESERVE</h3><span class="mint-status" id="reserve-status">Locked for the public</span></div>
-            <p class="mint-card-terms">200 heroes · Wallet 2 only · team reserve IDs 1–200 · reserved, not yet minted · locked for the public</p>
-            <p class="mint-remaining" id="reserve-remaining">200 / 200 remaining</p>
-            <p class="mint-locked-note">🔒 Reserved for Wallet 2 — no public mint</p>
-          </article>
-
-          <article class="mint-card" id="card-paid">
-            <div class="mint-card-head"><h3>PAID MINT</h3><span class="mint-status" id="paid-status">Locked — not live yet</span></div>
-            <p class="mint-card-terms">200 heroes · $0.50 · cap 5/wallet · opens after the free mint sells out</p>
-            <p class="mint-remaining" id="paid-remaining">200 / 200 remaining</p>
-            <div class="paid-row">
-              <div class="qty" aria-label="Paid mint quantity">
-                <button id="qty-minus" class="qty-btn" type="button" aria-label="Decrease quantity">−</button>
-                <span id="qty-value" class="qty-value">1</span>
-                <button id="qty-plus" class="qty-btn" type="button" aria-label="Increase quantity">+</button>
-              </div>
-              <button id="mint-paid-btn" class="btn btn-secondary" type="button" disabled>Mint Paid · $0.50</button>
-            </div>
+          <article class="mint-card mint-card-locked" id="card-team-keep">
+            <div class="mint-card-head"><h3>TEAM KEEP</h3><span class="mint-status" id="keep-status">Minted to Wallet 2</span></div>
+            <p class="mint-card-terms">250 heroes · IDs 1–250 · already minted to Wallet 2 · held by the team</p>
+            <p class="mint-remaining" id="keep-remaining">250 / 250 minted to Wallet 2</p>
+            <p class="mint-locked-note">Team keep — no public mint</p>
           </article>
         </div>
-        <p class="mint-note" id="mint-note">750 free + 250 team keep = 1,000 heroes. Mint directly on OpenSea.. Gas is paid in ETH on Robinhood Chain.</p>
+        <p class="mint-note" id="mint-note">750 free public mint on OpenSea (cap 2/wallet) + 250 team keep already minted to Wallet 2 = 1,000 heroes. Network gas is in ETH on Robinhood Chain.</p>
         <p class="tx-status" id="tx-status" role="status" aria-live="polite"></p>
       </div>
     </div>
@@ -227,13 +213,10 @@
         <span class="alloc-name">FREE MINT</span><span class="alloc-num">750</span><span>Free on OpenSea · cap 2/wallet · opens 18:00 WIB, 24 Dec 2026</span>
       </div>
       <div class="alloc-row" role="row">
-        <span class="alloc-name">TEAM KEEP</span><span class="alloc-num">250</span><span>Team wallet only · IDs 1–250 minted to the team wallet · held by the team</span>
-      </div>
-      <div class="alloc-row" role="row">
-        <span class="alloc-name">TOTAL</span><span class="alloc-num">1,000</span><span>750 free public + 250 team keep · no paid mint</span>
+        <span class="alloc-name">TEAM KEEP</span><span class="alloc-num">250</span><span>IDs 1–250 already minted to Wallet 2 · held by the team</span>
       </div>
       <div class="alloc-row alloc-total" role="row">
-        <span class="alloc-name">Total supply</span><span class="alloc-num">1,000</span><span>Creator royalty 10% on secondary sales</span>
+        <span class="alloc-name">TOTAL</span><span class="alloc-num">1,000</span><span>750 free public + 250 team keep · creator royalty 10% on secondary sales</span>
       </div>
     </div>
   </section>
@@ -269,9 +252,9 @@
         <p>750 heroes mint for free on OpenSea, max 2 per wallet, on Robinhood Chain.</p>
       </li>
       <li>
-        <p class="road-date">After the free phase</p>
-        <h3>Paid mint phase</h3>
-        <p>200 heroes at $0.50 each, max 5 per wallet. The mint panel above shows the live phase from the contract.</p>
+        <p class="road-date">Before the free mint</p>
+        <h3>Team keep minted</h3>
+        <p>250 heroes (IDs 1–250) are already minted to Wallet 2 and held by the team. The remaining 750 are the free public mint.</p>
       </li>
       <li>
         <p class="road-date">Dec 25–30, 2026</p>
@@ -292,24 +275,24 @@
     <ol class="steps">
       <li><strong>Connect your wallet.</strong> Use the Connect Wallet button above.</li>
       <li><strong>Switch to Robinhood Chain</strong> (chain ID 4663). The site will ask your wallet to switch or add the network.</li>
-      <li><strong>Mint in the live phase.</strong> Free mint on OpenSea allows 2 heroes per wallet. You will confirm the transaction in your wallet and pay network gas in ETH.</li>
+      <li><strong>Mint free on OpenSea.</strong> The free mint allows 2 heroes per wallet. You will confirm the transaction in your wallet and pay network gas in ETH.</li>
     </ol>
     <div class="faq">
       <details>
         <summary>When does minting open?</summary>
-        <p>The free mint opens on Dec 24, 2026 at 18:00 WIB (11:00 UTC). The mint panel above shows the live phase read from the contract once it is published.</p>
+        <p>The free mint opens on Dec 24, 2026 at 18:00 WIB (11:00 UTC) on OpenSea. The mint panel above shows the live supply read from the contract.</p>
       </details>
       <details>
         <summary>What does it cost?</summary>
-        <p>600 heroes mint for free (max 1 per wallet) and 200 mint at $0.50 each (max 5 per wallet), plus network gas. The remaining 200 are the team reserve: reserved and not yet minted — IDs 1–200 are locked owner-only and will be minted later as needed. Creator royalty is 10%.</p>
+        <p>750 heroes mint for free on OpenSea (max 2 per wallet); you only pay network gas in ETH. Creator royalty is 10% on secondary sales.</p>
       </details>
       <details>
         <summary>How is the 1,000 supply split?</summary>
-        <p>600 heroes are the free mint (max 1 per wallet), 200 are the paid mint at $0.50 (max 5 per wallet), and 200 are the team reserve, disclosed here and in the allocation table above. The reserve is not minted yet: IDs 1–200 are locked owner-only and will be minted later as needed. 600 + 200 + 200 = 1,000.</p>
+        <p>750 heroes are the free public mint on OpenSea (max 2 per wallet) and 250 are the team keep (IDs 1–250, already minted to Wallet 2), disclosed here and in the allocation table above. 750 + 250 = 1,000.</p>
       </details>
       <details>
-        <summary>Does pre-registering guarantee a mint or allowlist spot?</summary>
-        <p>No. Pre-registering is only a sign-up list for the game launch. It does not guarantee a free mint, an allowlist spot, or any reward. Minting is first come, first served in each phase, within the per-wallet caps.</p>
+        <summary>Does pre-registering guarantee a mint?</summary>
+        <p>No. Pre-registering is only a sign-up list for the game launch. It does not guarantee a free mint, an allowlist spot, or any reward. The free mint is first come, first served, max 2 heroes per wallet.</p>
       </details>
       <details>
         <summary>What is the royalty?</summary>
@@ -335,7 +318,7 @@
     <h2>Pre-Register for the game</h2>
     <p class="game-release game-release-inline">Game release: December 31, 2026</p>
     <p class="section-sub">Leave your wallet address so we can recognise returning heroes when the game opens.
-      Pre-registering is only a sign-up list — it does not guarantee a free mint, an allowlist spot, or any reward.</p>
+      Pre-registering is only a sign-up list — it does not guarantee a free mint or any reward.</p>
 
     <div class="prereg-panel">
       <p class="prereg-count" id="prereg-count" role="status">Registered heroes: —</p>
