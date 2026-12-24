@@ -1,1 +1,358 @@
-<!doctype html><title>War of the Kings</title><h1>War of the Kings</h1><p>1,000 unique MMORPG heroes. Game release: December 31, 2026.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAR OF THE KINGS — Mint</title>
+<meta name="description" content="WAR OF THE KINGS: 1,000 unique MMORPG heroes on Robinhood Chain. 600 free mint, 200 paid mint at $0.50, 200 team reserve. Free mint opens Dec 24, 2026, 18:00 WIB. Game release: December 31, 2026.">
+<meta property="og:title" content="WAR OF THE KINGS — Mint">
+<meta property="og:description" content="1,000 unique MMORPG heroes. Free mint opens Dec 24, 2026, 18:00 WIB. Game release: December 31, 2026.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero-banner.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 44 L14 18 L26 34 L32 12 L38 34 L50 18 L56 44 Z' fill='none' stroke='%23c9a45c' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M10 52 H54' stroke='%23c9a45c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="War of the Kings — home">
+    <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 44 L14 18 L26 34 L32 12 L38 34 L50 18 L56 44 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M10 52 H54" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+    <span>WAR OF THE KINGS</span>
+  </a>
+  <nav class="topnav">
+    <a href="#lore">World</a>
+    <a href="#heroes">Heroes</a>
+    <a href="#allocation">Allocation</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#pre-register">Pre-Register</a>
+    <a id="opensea-link" class="nav-link" href="https://opensea.io/War-Of-The-King" target="_blank" rel="noopener">OpenSea</a>
+    <button id="connect-btn" class="btn btn-ghost connect-wallet-btn" type="button">Connect Wallet</button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ============ BANNER HERO ============ -->
+  <section class="banner-hero" aria-label="War of the Kings">
+    <img class="banner-img" src="assets/hero-banner.webp" alt="Four heroes of War of the Kings before a sky kingdom" width="1920" height="640" fetchpriority="high">
+    <div class="banner-overlay">
+      <p class="banner-eyebrow">1,000 MMORPG heroes · Robinhood Chain</p>
+      <h1 class="banner-title">WAR OF<br>THE KINGS</h1>
+      <p class="banner-sub">Mercenary · Knight · King · God</p>
+      <p class="game-release banner-release">Game release: December 31, 2026</p>
+      <p class="banner-cta"><button class="btn btn-primary connect-wallet-btn" type="button">Connect Wallet</button>
+      <a class="btn banner-ghost" href="#pre-register">Pre-Register</a></p>
+    </div>
+  </section>
+
+  <!-- ============ HERO + MINT ============ -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">The gates open soon</p>
+      <h2 class="hero-h2">Claim your hero</h2>
+      <p class="lede">One thousand unique heroes, each with its own class and ten battle stats.
+        Mercenaries, Knights, Kings and Gods take the field — claim yours when the gates open.</p>
+      <p class="game-release">Game release: December 31, 2026</p>
+      <p class="hero-cta"><a class="btn btn-ghost" href="#pre-register">Pre-Register for the Game</a></p>
+
+      <div class="countdown-wrap">
+        <p class="countdown-label" id="countdown-label">Free mint opens Dec 24, 2026 · 18:00 WIB</p>
+        <div class="countdown" id="countdown" role="timer" aria-label="Countdown to free mint">
+          <div class="cd-cell"><span class="cd-num" id="cd-days">–</span><span class="cd-unit">days</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-hours">–</span><span class="cd-unit">hrs</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-mins">–</span><span class="cd-unit">min</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cd-secs">–</span><span class="cd-unit">sec</span></div>
+        </div>
+      </div>
+
+      <div class="mint-panel" id="mint">
+        <div class="mint-head">
+          <span class="phase-badge" id="phase-badge">Not live yet</span>
+          <span class="supply-text" id="supply-text">Supply 1,000</span>
+        </div>
+        <div class="supply-bar" aria-hidden="true"><div class="supply-fill" id="supply-fill"></div></div>
+        <p class="contract-line" id="contract-line" hidden></p>
+        <p class="wallet-line" id="wallet-line">Wallet not connected</p>
+
+        <button id="mint-free-btn" class="btn btn-primary btn-block" type="button" disabled>Mint opens Dec 24, 18:00 WIB</button>
+
+        <div class="paid-row">
+          <div class="qty" aria-label="Paid mint quantity">
+            <button id="qty-minus" class="qty-btn" type="button" aria-label="Decrease quantity">−</button>
+            <span id="qty-value" class="qty-value">1</span>
+            <button id="qty-plus" class="qty-btn" type="button" aria-label="Increase quantity">+</button>
+          </div>
+          <button id="mint-paid-btn" class="btn btn-secondary" type="button" disabled>Mint Paid · $0.50</button>
+        </div>
+        <p class="mint-note" id="mint-note">Free mint: 600 heroes, max 1 per wallet. Paid mint: 200 heroes at $0.50, max 5 per wallet. Gas is paid in ETH on Robinhood Chain.</p>
+        <p class="tx-status" id="tx-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <figure class="hero-art">
+      <img src="assets/hero-cards.webp" alt="Sample hero cards: Mercenary Kael Thorn, Knight Seraphina Vale, King Aldric Nocturne and God Aurelia Solenne" width="1408" height="1760" fetchpriority="high">
+      <figcaption>Sample heroes — Mercenary · Knight · King · God</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============ LORE / WORLD ============ -->
+  <section class="section" id="lore">
+    <p class="eyebrow">The world</p>
+    <h2>A kingdom without a king</h2>
+    <div class="lore-copy">
+      <p>The old crown has fallen, and no heir remains to claim it. Across the realm, four banners now rise:
+        the crossed swords of the Mercenaries, the shield of the Knights, the crown of the Kings, and the sun of the Gods.
+        Every road, guild hall and battlefield is choosing a side.</p>
+      <p>One thousand heroes answer the call — each with a class no other hero shares and a stat sheet that defines how they fight.
+        When the game opens, your hero is your banner. Choose well, and write the next reign yourself.</p>
+    </div>
+    <div class="pillar-grid">
+      <article class="pillar"><h3>Four banners</h3><p>Mercenary, Knight, King and God — four tiers, four ways to wage the war.</p></article>
+      <article class="pillar"><h3>1,000 unique classes</h3><p>Every hero carries a class of their own. No duplicates in the thousand.</p></article>
+      <article class="pillar"><h3>Built on stats</h3><p>Ten MMORPG stats — from HP and MP to ATK and DEF — shape every hero.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ TIERS ============ -->
+  <section class="section" id="tiers">
+    <h2>Four tiers, one battlefield</h2>
+    <p class="section-sub">Every hero belongs to one of four tiers. Tier is fixed at mint and shown on the card with its emblem.</p>
+    <div class="tier-grid">
+      <article class="tier-card tier-mercenary">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 18 L42 42 M44 18 L22 42" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M17 42 l5 5 M47 42 l-5 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Mercenary</h3>
+        <p class="tier-count">400 <span>heroes</span></p>
+        <p class="tier-blurb">Crossed swords. Rugged sellswords who fight for coin and glory alike.</p>
+      </article>
+      <article class="tier-card tier-knight">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 14 L46 19 V32 C46 42 40 48 32 51 C24 48 18 42 18 32 V19 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M32 20 V45" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Knight</h3>
+        <p class="tier-count">300 <span>heroes</span></p>
+        <p class="tier-blurb">The shield. Noble sworn blades bound by oath and honour.</p>
+      </article>
+      <article class="tier-card tier-king">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 42 L20 24 L28 34 L32 20 L36 34 L44 24 L48 42 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 48 H46" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>King</h3>
+        <p class="tier-count">200 <span>heroes</span></p>
+        <p class="tier-blurb">The crown. Majestic rulers whose word moves armies.</p>
+      </article>
+      <article class="tier-card tier-god">
+        <svg class="emblem" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="3"/><path d="M32 12 V18 M32 46 V52 M12 32 H18 M46 32 H52 M18 18 L22 22 M42 42 L46 46 M46 18 L42 22 M22 42 L18 46" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>God</h3>
+        <p class="tier-count">100 <span>heroes</span></p>
+        <p class="tier-blurb">The sun. Radiant divine beings, the rarest of the thousand.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ HERO SHOWCASE ============ -->
+  <section class="section" id="heroes">
+    <p class="eyebrow">Hero showcase</p>
+    <h2>Meet four of the thousand</h2>
+    <p class="section-sub">Sample heroes with example classes and stat sheets. Final hero details are set at mint.</p>
+    <div class="showcase-grid">
+      <article class="hero-card tier-mercenary">
+        <p class="hero-tier">Mercenary · Crossed Swords</p>
+        <h3>Kael Thorn</h3>
+        <p class="hero-class">Example class: Shadow Duelist</p>
+        <p class="hero-desc">A rugged rogue swordsman who sells his blade to the highest banner — and keeps his own counsel.</p>
+        <dl class="mini-stats">
+          <div><dt>HP</dt><dd>820</dd></div><div><dt>MP</dt><dd>240</dd></div><div><dt>STR</dt><dd>68</dd></div><div><dt>DEX</dt><dd>84</dd></div><div><dt>INT</dt><dd>41</dd></div>
+          <div><dt>VIT</dt><dd>57</dd></div><div><dt>AGI</dt><dd>88</dd></div><div><dt>LUK</dt><dd>63</dd></div><div><dt>ATK</dt><dd>79</dd></div><div><dt>DEF</dt><dd>48</dd></div>
+        </dl>
+      </article>
+      <article class="hero-card tier-knight">
+        <p class="hero-tier">Knight · Shield</p>
+        <h3>Seraphina Vale</h3>
+        <p class="hero-class">Example class: Dawn Paladin</p>
+        <p class="hero-desc">A noble knight in silver and blue, sworn to hold the line where others break.</p>
+        <dl class="mini-stats">
+          <div><dt>HP</dt><dd>1,040</dd></div><div><dt>MP</dt><dd>390</dd></div><div><dt>STR</dt><dd>74</dd></div><div><dt>DEX</dt><dd>62</dd></div><div><dt>INT</dt><dd>58</dd></div>
+          <div><dt>VIT</dt><dd>81</dd></div><div><dt>AGI</dt><dd>55</dd></div><div><dt>LUK</dt><dd>52</dd></div><div><dt>ATK</dt><dd>72</dd></div><div><dt>DEF</dt><dd>86</dd></div>
+        </dl>
+      </article>
+      <article class="hero-card tier-king">
+        <p class="hero-tier">King · Crown</p>
+        <h3>Aldric Nocturne</h3>
+        <p class="hero-class">Example class: Night Sovereign</p>
+        <p class="hero-desc">A majestic king in violet and gold, ruling the night court with an iron calm.</p>
+        <dl class="mini-stats">
+          <div><dt>HP</dt><dd>1,260</dd></div><div><dt>MP</dt><dd>560</dd></div><div><dt>STR</dt><dd>82</dd></div><div><dt>DEX</dt><dd>66</dd></div><div><dt>INT</dt><dd>88</dd></div>
+          <div><dt>VIT</dt><dd>79</dd></div><div><dt>AGI</dt><dd>58</dd></div><div><dt>LUK</dt><dd>61</dd></div><div><dt>ATK</dt><dd>90</dd></div><div><dt>DEF</dt><dd>84</dd></div>
+        </dl>
+      </article>
+      <article class="hero-card tier-god">
+        <p class="hero-tier">God · Sun</p>
+        <h3>Aurelia Solenne</h3>
+        <p class="hero-class">Example class: Solar Oracle</p>
+        <p class="hero-desc">A radiant divine goddess whose light the whole realm watches for omens.</p>
+        <dl class="mini-stats">
+          <div><dt>HP</dt><dd>1,480</dd></div><div><dt>MP</dt><dd>920</dd></div><div><dt>STR</dt><dd>76</dd></div><div><dt>DEX</dt><dd>71</dd></div><div><dt>INT</dt><dd>97</dd></div>
+          <div><dt>VIT</dt><dd>88</dd></div><div><dt>AGI</dt><dd>69</dd></div><div><dt>LUK</dt><dd>80</dd></div><div><dt>ATK</dt><dd>94</dd></div><div><dt>DEF</dt><dd>91</dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ALLOCATION ============ -->
+  <section class="section" id="allocation">
+    <h2>Allocation, in the open</h2>
+    <p class="section-sub">Total supply is 1,000 heroes. Here is exactly where every one of them goes.</p>
+    <div class="alloc-table" role="table" aria-label="Supply allocation">
+      <div class="alloc-row alloc-head" role="row">
+        <span role="columnheader">Pool</span><span role="columnheader">Heroes</span><span role="columnheader">Terms</span>
+      </div>
+      <div class="alloc-row" role="row">
+        <span class="alloc-name">Free mint</span><span class="alloc-num">600</span><span>Free · max 1 per wallet · opens Dec 24, 2026, 18:00 WIB</span>
+      </div>
+      <div class="alloc-row" role="row">
+        <span class="alloc-name">Paid mint</span><span class="alloc-num">200</span><span>$0.50 per hero · max 5 per wallet</span>
+      </div>
+      <div class="alloc-row" role="row">
+        <span class="alloc-name">Team reserve</span><span class="alloc-num">200</span><span>Reserved, not yet minted — IDs 1–200 locked owner-only, minted later as needed</span>
+      </div>
+      <div class="alloc-row alloc-total" role="row">
+        <span class="alloc-name">Total supply</span><span class="alloc-num">1,000</span><span>Creator royalty 10% on secondary sales</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLASSES & STATS ============ -->
+  <section class="section" id="stats">
+    <h2>1,000 unique classes · 10 stats</h2>
+    <p class="section-sub">No two heroes share a class. Each carries a full MMORPG stat sheet into the game.</p>
+    <p class="game-release game-release-inline">Game release: December 31, 2026</p>
+    <ul class="stat-grid">
+      <li><strong>HP</strong><span>Health</span></li>
+      <li><strong>MP</strong><span>Mana</span></li>
+      <li><strong>STR</strong><span>Strength</span></li>
+      <li><strong>DEX</strong><span>Dexterity</span></li>
+      <li><strong>INT</strong><span>Intelligence</span></li>
+      <li><strong>VIT</strong><span>Vitality</span></li>
+      <li><strong>AGI</strong><span>Agility</span></li>
+      <li><strong>LUK</strong><span>Luck</span></li>
+      <li><strong>ATK</strong><span>Attack</span></li>
+      <li><strong>DEF</strong><span>Defense</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ ROADMAP ============ -->
+  <section class="section" id="roadmap">
+    <p class="eyebrow">Roadmap</p>
+    <h2>The road to launch</h2>
+    <p class="section-sub">This roadmap is our current plan, not a guarantee — steps may move, and any change will be announced here.</p>
+    <ol class="roadmap">
+      <li>
+        <p class="road-date">Dec 24, 2026 · 18:00 WIB</p>
+        <h3>Free mint opens</h3>
+        <p>600 heroes mint for free, max 1 per wallet, on Robinhood Chain.</p>
+      </li>
+      <li>
+        <p class="road-date">After the free phase</p>
+        <h3>Paid mint phase</h3>
+        <p>200 heroes at $0.50 each, max 5 per wallet. The mint panel above shows the live phase from the contract.</p>
+      </li>
+      <li>
+        <p class="road-date">Dec 25–30, 2026</p>
+        <h3>Final launch preparation</h3>
+        <p>Planned final checks before the game opens. Pre-registered wallets are on the sign-up list for launch updates.</p>
+      </li>
+      <li>
+        <p class="road-date">December 31, 2026</p>
+        <h3>Game release</h3>
+        <p>Game release: December 31, 2026. Holders bring their heroes into the game.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ HOW TO MINT ============ -->
+  <section class="section" id="how">
+    <h2>How to mint</h2>
+    <ol class="steps">
+      <li><strong>Connect your wallet.</strong> Use the Connect Wallet button above.</li>
+      <li><strong>Switch to Robinhood Chain</strong> (chain ID 4663). The site will ask your wallet to switch or add the network.</li>
+      <li><strong>Mint in the live phase.</strong> Free mint allows 1 hero per wallet; the paid phase allows up to 5 at $0.50 each. You will confirm the transaction in your wallet and pay network gas in ETH.</li>
+    </ol>
+    <div class="faq">
+      <details>
+        <summary>When does minting open?</summary>
+        <p>The free mint opens on Dec 24, 2026 at 18:00 WIB (11:00 UTC). The mint panel above shows the live phase read from the contract once it is published.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>600 heroes mint for free (max 1 per wallet) and 200 mint at $0.50 each (max 5 per wallet), plus network gas. The remaining 200 are the team reserve: reserved and not yet minted — IDs 1–200 are locked owner-only and will be minted later as needed. Creator royalty is 10%.</p>
+      </details>
+      <details>
+        <summary>How is the 1,000 supply split?</summary>
+        <p>600 heroes are the free mint (max 1 per wallet), 200 are the paid mint at $0.50 (max 5 per wallet), and 200 are the team reserve, disclosed here and in the allocation table above. The reserve is not minted yet: IDs 1–200 are locked owner-only and will be minted later as needed. 600 + 200 + 200 = 1,000.</p>
+      </details>
+      <details>
+        <summary>Does pre-registering guarantee a mint or allowlist spot?</summary>
+        <p>No. Pre-registering is only a sign-up list for the game launch. It does not guarantee a free mint, an allowlist spot, or any reward. Minting is first come, first served in each phase, within the per-wallet caps.</p>
+      </details>
+      <details>
+        <summary>What is the royalty?</summary>
+        <p>Creator royalty is 10% on secondary sales.</p>
+      </details>
+      <details>
+        <summary>Are the four heroes above the exact heroes I will mint?</summary>
+        <p>Kael Thorn, Seraphina Vale, Aldric Nocturne and Aurelia Solenne are sample heroes with example classes and stat sheets. Every minted hero has its own unique class and stats, set at mint.</p>
+      </details>
+      <details>
+        <summary>Is the roadmap guaranteed?</summary>
+        <p>The roadmap is our current plan, not a guarantee. The free mint opens Dec 24, 2026 at 18:00 WIB and the game release is planned for December 31, 2026; if a step moves, we will announce it here.</p>
+      </details>
+      <details>
+        <summary>When does the game release?</summary>
+        <p>Game release: December 31, 2026.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ============ PRE-REGISTER ============ -->
+  <section class="section" id="pre-register">
+    <h2>Pre-Register for the game</h2>
+    <p class="game-release game-release-inline">Game release: December 31, 2026</p>
+    <p class="section-sub">Leave your wallet address so we can recognise returning heroes when the game opens.
+      Pre-registering is only a sign-up list — it does not guarantee a free mint, an allowlist spot, or any reward.</p>
+
+    <div class="prereg-panel">
+      <p class="prereg-count" id="prereg-count" role="status">Registered heroes: —</p>
+      <form id="prereg-form" novalidate>
+        <label class="field">
+          <span>Wallet address <em>(required)</em></span>
+          <input id="prereg-wallet" name="wallet" type="text" inputmode="text" autocomplete="off"
+                 spellcheck="false" placeholder="0x…" aria-describedby="prereg-status">
+        </label>
+        <button id="prereg-use-wallet" class="btn btn-ghost btn-small" type="button" hidden>Use connected wallet</button>
+        <button id="prereg-connect" class="btn btn-ghost btn-small connect-wallet-btn" type="button">Connect Wallet</button>
+        <label class="field">
+          <span>Email <em>(optional)</em></span>
+          <input id="prereg-email" name="email" type="email" autocomplete="email"
+                 spellcheck="false" placeholder="you@example.com" aria-describedby="prereg-status">
+        </label>
+        <button id="prereg-sign" class="btn btn-secondary btn-block" type="button">Sign to Pre-Register · Free</button>
+        <button id="prereg-submit" class="btn btn-primary btn-block" type="submit">Pre-Register</button>
+        <p class="prereg-fine">Signing is a free wallet message (personal_sign), not a transaction — no gas, no payment. We will never ask for your private key or seed phrase.</p>
+        <p class="prereg-status warn" id="prereg-status" role="status" aria-live="polite">Pre-registration is not open yet. Please check back soon.</p>
+        <p class="prereg-fine">One registration per wallet. We only use your email, if you give one, for game launch updates.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-brand">WAR OF THE KINGS</p>
+  <p>1,000 unique MMORPG heroes on Robinhood Chain · Game release: December 31, 2026</p>
+  <p><a href="https://opensea.io/War-Of-The-King" target="_blank" rel="noopener">OpenSea — War Of The King</a></p>
+  <p class="footer-fine">Sample hero cards shown above. Always verify the contract address on this page before minting.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
