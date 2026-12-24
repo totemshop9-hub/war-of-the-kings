@@ -278,22 +278,24 @@ main{max-width:var(--max); margin:0 auto; padding:0 1rem 3rem}
 /* ---------- banner hero (fresh bright webtoon) ---------- */
 .banner-hero{position:relative;margin:1rem calc(50% - 50vw) 0;width:100vw;overflow:hidden;background:#bfe0f5}
 .banner-img{width:100%;height:clamp(340px,52vw,560px);object-fit:cover;object-position:center 38%}
-.banner-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem;background:radial-gradient(ellipse 62% 72% at 50% 46%,rgba(255,251,240,.42),rgba(255,251,240,0) 70%)}
+.banner-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;padding:1rem 1rem 1.2rem;background:radial-gradient(ellipse 62% 72% at 50% 46%,rgba(255,251,240,.42),rgba(255,251,240,0) 70%)}
 .banner-eyebrow{margin:0;color:#5b4a1f;text-transform:uppercase;letter-spacing:.34em;font-size:clamp(.58rem,1.6vw,.75rem);font-weight:700;text-shadow:0 1px 8px rgba(255,255,255,.9)}
 .banner-title{margin:.35rem 0 .2rem;font-family:"Cinzel",Georgia,serif;font-weight:800;letter-spacing:.14em;line-height:1.08;font-size:clamp(2rem,7.5vw,4.4rem);background:linear-gradient(180deg,#8a6420 0%,#c9a45c 38%,#f3dfae 52%,#b98c3e 68%,#7c5a1c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 3px rgba(255,255,255,.85)) drop-shadow(0 4px 14px rgba(90,64,10,.35))}
 .banner-sub{margin:.1rem 0 .7rem;font-family:"Playfair Display",Georgia,serif;font-style:italic;color:#4a3d22;font-size:clamp(.9rem,2.4vw,1.15rem);letter-spacing:.08em;text-shadow:0 1px 8px rgba(255,255,255,.95)}
 .banner-release{background:rgba(255,252,244,.78);color:#7c5a1c;border-color:rgba(160,120,45,.7);margin:0;backdrop-filter:blur(3px)}
 .hero-h2{font-size:clamp(1.9rem,6vw,2.7rem);margin:.4rem 0 .7rem;letter-spacing:.06em;color:var(--gold-2)}
 .brand{letter-spacing:.12em;color:var(--gold-2)}
-@media (max-width:639px){.banner-img{height:380px;object-position:center 30%}.banner-overlay{justify-content:flex-start;padding-top:2.2rem}}
+@media (max-width:639px){.banner-img{height:380px;object-position:center 30%}.banner-overlay{justify-content:flex-end}}
 .banner-cta{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin:.9rem 0 0}
 .banner-ghost{background:rgba(255,252,244,.8);color:#7c5a1c;border-color:rgba(160,120,45,.7)}
 #prereg-sign{margin-bottom:.6rem}
 #prereg-connect{margin:-.3rem 0 .9rem .4rem}
 @media (max-width:639px){
   .banner-img{height:64vw;min-height:250px;object-position:center 42%}
-  .banner-overlay{justify-content:center;padding:.6rem}
+  .banner-overlay{justify-content:flex-end;padding:.6rem}
   .banner-title{font-size:1.85rem}
   .banner-cta{margin-top:.6rem}
   .banner-cta .btn{padding:.55rem .95rem;font-size:.9rem}
 }
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
